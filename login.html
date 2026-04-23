@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - DBT Awareness</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100vh - 96px);
+            padding: 2rem;
+        }
+        .login-card {
+            width: 100%;
+            max-width: 450px;
+        }
+        .form-tabs {
+            display: flex;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--card-border);
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 10px;
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 500;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+        .tab-btn.active {
+            color: var(--text-main);
+            border-bottom: 2px solid #4361EE;
+        }
+        .form-section {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        .form-section.active {
+            display: block;
+        }
+        .forgot-link {
+            color: #A981FF;
+            text-decoration: none;
+            font-size: 0.9rem;
+            float: right;
+            margin-top: 0.5rem;
+            cursor: pointer;
+        }
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+        .msg-box {
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            display: none;
+        }
+        .msg-error {
+            background: rgba(239, 35, 60, 0.15);
+            color: #FF5A71;
+            border: 1px solid rgba(239, 35, 60, 0.3);
+            display: block;
+        }
+        .msg-success {
+            background: rgba(6, 214, 160, 0.15);
+            color: #06D6A0;
+            border: 1px solid rgba(6, 214, 160, 0.3);
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar scrolled">
+        <div class="logo">
+            <a href="index.html">DBT Awareness</a>
+        </div>
+    </nav>
+
+    <div class="login-wrapper">
+        <div class="glass-card login-card glow-border">
+            <div class="form-tabs">
+                <button class="tab-btn active" id="tabLogin">Login</button>
+                <button class="tab-btn" id="tabRegister">Register</button>
+            </div>
+
+            <div id="msgBox" class="msg-box"></div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="form-section active">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="loginUser" placeholder="Enter username" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPass" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn btn-primary glow-effect w-100" style="width:100%">Sign In</button>
+                <p class="forgot-link" id="linkForgot">Forgot Password?</p>
+            </form>
+
+            <!-- Register Form -->
+            <form id="registerForm" class="form-section">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="regUser" placeholder="Choose a username" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="regPass" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="btn btn-primary glow-effect w-100" style="width:100%">Create Account</button>
+            </form>
+
+            <!-- Forgot Password Form -->
+            <form id="forgotForm" class="form-section">
+                <p style="color:var(--text-muted); margin-bottom:1rem; font-size:0.9rem;">Enter your username to reset your password.</p>
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="forgotUser" placeholder="Enter username" required>
+                </div>
+                <button type="submit" class="btn btn-primary glow-effect w-100" style="width:100%">Reset Password</button>
+                <p class="forgot-link" id="linkBackLogin" style="float:none; display:inline-block; margin-top:1rem;">← Back to Login</p>
+            </form>
+
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

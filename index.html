@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBT Awareness - Understand Your Benefits</title>
+    <meta name="description" content="Learn the difference between Aadhaar linked vs DBT enabled (seeded) bank accounts, and how to check your bank seeding status for scholarships and benefits.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <!-- 1️⃣ Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#home">DBT Awareness</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#difference">The Difference</a></li>
+            <li><a href="#status">Check Status</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-header">
+            <span class="mobile-menu-title">Menu</span>
+            <button id="closeMenuBtn" class="icon-btn" type="button" aria-label="Close menu">
+                <i class="fas fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#difference">The Difference</a></li>
+            <li><a href="#status">Check Status</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </div>
+
+    <!-- 2️⃣ Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Unlock Your Benefits</h1>
+            <p>Understand the critical difference between Aadhaar Linked and DBT Enabled bank accounts.</p>
+            <a href="#difference" class="btn btn-primary glow-effect">Learn More</a>
+        </div>
+    </section>
+
+    <!-- 3️⃣ Why it Matters Section -->
+    <section id="difference" class="why-matters">
+        <div class="container">
+            <h2 class="section-title">Why it Matters?</h2>
+            <div class="cards-wrapper">
+
+                <!-- Card 1 -->
+                <div class="card glass-card">
+                    <div class="icon-wrapper">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Aadhaar Linked</h3>
+                    <p>This means your Aadhaar number is updated in your bank KYC records. It is used only for identity
+                        verification.</p>
+                    <span class="badge badge-red">Not enough for Scholarships</span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card glass-card glow-border">
+                    <div class="icon-wrapper icon-green">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>DBT Enabled <span class="sub">(Seeded)</span></h3>
+                    <p>Your account is mapped in the NPCI database and government benefits like scholarships are
+                        transferred only to this account.</p>
+                    <span class="badge badge-green">Required for Benefits</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4️⃣ Student Queries Section -->
+    <section class="student-queries">
+        <div class="container">
+            <h2 class="section-title">Student Queries</h2>
+            <div class="query-grid">
+
+                <!-- Left Card: Form -->
+                <div class="query-form-card glass-card">
+                    <h3>Ask a Question</h3>
+                    <form id="queryForm">
+                        <div class="form-group">
+                            <label for="studentName">Name</label>
+                            <input type="text" id="studentName" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="studentQuery">Your Query</label>
+                            <textarea id="studentQuery" rows="4" placeholder="What would you like to know?"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary glow-effect">Submit Query</button>
+                    </form>
+                </div>
+
+                <!-- Right Card: Recent Queries -->
+                <div class="recent-queries-card glass-card">
+                    <div class="recent-header">
+                        <h3>Recent Queries <span class="db-badge">(Local DB)</span></h3>
+                        <button id="clearDataBtn" class="btn btn-outline-red">Clear Data</button>
+                    </div>
+                    <div id="queriesList" class="queries-list">
+                        <p class="empty-state">No queries yet. Be the first to ask!</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5️⃣ How to Ensure You Receive Benefits -->
+    <section class="ensure-benefits">
+        <div class="container">
+            <h2 class="section-title">How to Ensure You Receive Benefits</h2>
+            <div class="steps-container">
+
+                <!-- Step 1 -->
+                <div class="step-card glass-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Visit Your Bank</h3>
+                        <p>Visit your bank branch and request Aadhaar Seeding for DBT.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step-card glass-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Submit Mandate</h3>
+                        <p>Fill the NPCI mandate form to map your Aadhaar with your bank account.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step-card glass-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Verify Status</h3>
+                        <p>Check your seeding status through UIDAI or your bank portal.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6️⃣ Check Status Section -->
+    <section id="status" class="check-status banner-gradient">
+        <div class="container text-center">
+            <h2>Check Your Seeding Status</h2>
+            <p>Don't miss out on your scholarship. Verify your Aadhaar Bank Seeding status today.</p>
+            <a href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener noreferrer"
+                class="btn btn-light glow-effect">Login to MyAadhaar & Check Status</a>
+            <p class="small-text">(Login required &rarr; Select "Bank Seeding Status")</p>
+        </div>
+    </section>
+
+    <!-- 7️⃣ FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="accordion">
+
+                <div class="accordion-item glass-card">
+                    <button class="accordion-header">
+                        Can I have Aadhaar linked to multiple accounts?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Yes, you can have your Aadhaar linked to multiple bank accounts for KYC purposes. However, it
+                            can only be seeded for DBT (Direct Benefit Transfer) in ONE account at any given time.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item glass-card">
+                    <button class="accordion-header">
+                        Which account receives the money?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Scholarship and other DBT payments are automatically transferred to the single bank account
+                            that is mapped with NPCI (National Payments Corporation of India) for DBT. This is your "DBT
+                            Seeded" account.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item glass-card">
+                    <button class="accordion-header">
+                        Is linking the same as seeding?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>No. Aadhaar "Linking" just updates your KYC record indicating your identity. Aadhaar
+                            "Seeding" explicitly instructs the bank to map your account with NPCI to receive government
+                            subsidies through DBT.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8️⃣ Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Student Awareness Initiative. Built for Education.</p>
+        </div>
+    </footer>
+
+    <button id="backToTopBtn" class="back-to-top" type="button" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
